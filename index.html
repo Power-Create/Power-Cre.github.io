@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>在线证书验真系统</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+        }
+        body {
+            background-color: #f5f7fa;
+            min-height: 100vh;
+        }
+        .header-bar {
+            background-color: #0088cc;
+            color: white;
+            padding: 15px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+        .header-title {
+            font-size: 18px;
+            font-weight: 500;
+        }
+        .container {
+            padding: 20px;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        .page-title {
+            text-align: center;
+            font-size: 20px;
+            color: #333;
+            margin: 20px 0;
+            font-weight: 500;
+        }
+        .info-table {
+            width: 100%;
+            background-color: white;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+        }
+        .table-row {
+            display: flex;
+            border-bottom: 1px solid #eee;
+        }
+        .table-row:last-child {
+            border-bottom: none;
+        }
+        .table-label {
+            width: 35%;
+            padding: 15px;
+            background-color: #f8f9fa;
+            color: #666;
+            font-size: 15px;
+        }
+        .table-value {
+            width: 65%;
+            padding: 15px;
+            color: #333;
+            font-size: 15px;
+            word-break: break-all;
+        }
+    </style>
+</head>
+<body>
+    <div class="header-bar">
+        <div class="header-title">在线证书验真系统</div>
+        <div style="width:24px;height:24px;background:#fff;opacity:0.7;border-radius:2px;"></div>
+    </div>
+
+    <div class="container">
+        <div class="page-title">请校对证书上的信息是否与以下内容一致</div>
+
+        <div class="info-table">
+            <div class="table-row">
+                <div class="table-label">证书编号:<br>Certificate No.</div>
+                <div class="table-value">GJ352509WL38366</div>
+            </div>
+            <div class="table-row">
+                <div class="table-label">证书单位:<br>Client.</div>
+                <div class="table-value">烟台科盛达工业科技有限公司</div>
+            </div>
+            <div class="table-row">
+                <div class="table-label">仪器名称:<br>Description.</div>
+                <div class="table-value">压力表</div>
+            </div>
+            <div class="table-row">
+                <div class="table-label">型号规格:<br>Model/Type.</div>
+                <div class="table-value">1.6MPa</div>
+            </div>
+            <div class="table-row">
+                <div class="table-label">出厂编号:<br>Serial No.</div>
+                <div class="table-value">25034133</div>
+            </div>
+            <div class="table-row">
+                <div class="table-label">管理编号:<br>Asset No.</div>
+                <div class="table-value">SG-266</div>
+            </div>
+            <div class="table-row">
+                <div class="table-label">校准日期:<br>Cal.Date.</div>
+                <div class="table-value">2026-04-11</div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
